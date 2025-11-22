@@ -1,0 +1,121 @@
+.header {
+  background-color: var(--color-surface);
+  box-shadow: var(--shadow-md);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.header__top {
+  background-color: var(--color-primary);
+  color: white;
+  padding: 8px 16px;
+  text-align: center;
+  font-size: 12px;
+}
+
+.header__main {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 16px 20px;
+  flex-wrap: wrap;
+}
+
+.header__logo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+}
+
+.header__title {
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--color-text);
+}
+
+.header__search {
+  flex: 1;
+  min-width: 200px;
+  padding: 10px 16px;
+  border: 1px solid var(--color-gray-1);
+  border-radius: var(--radius-md);
+  font-size: 14px;
+  transition: border-color var(--transition-fast);
+}
+
+.header__search:focus {
+  outline: none;
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 3px rgba(242, 101, 30, 0.1);
+}
+
+.header__actions {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.header__btn {
+  padding: 8px 12px;
+  background-color: var(--color-background);
+  border: 1px solid var(--color-gray-1);
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  transition: all var(--transition-fast);
+}
+
+.header__btn:hover {
+  background-color: var(--color-primary);
+  color: white;
+  border-color: var(--color-primary);
+  transform: translateY(-2px);
+}
+
+.header__btn--logout:hover {
+  background-color: var(--color-error);
+  border-color: var(--color-error);
+}
+
+@media (max-width: 768px) {
+  .header__main {
+    flex-direction: column;
+  }
+  
+  .header__search {
+    width: 100%;
+  }
+  
+  .header__actions {
+    width: 100%;
+    justify-content: space-between;
+  }
+}
+.header__logo-img {
+  width: 40px;
+  height: 40px;
+  border-radius: 8px;
+  object-fit: cover;
+  transition: transform 0.2s;
+}
+
+.header__logo-img:hover {
+  transform: scale(1.05);
+}
+.header__top {
+  background-color: var(--color-primary);
+  padding: 0;
+  overflow: hidden;
+}
+
+.header__top-banner {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: cover;
+  max-height: 150px;
+}

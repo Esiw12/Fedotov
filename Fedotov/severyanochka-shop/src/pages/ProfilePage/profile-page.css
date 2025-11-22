@@ -1,0 +1,106 @@
+.profile-page {
+  width: 100%;
+  max-width: 600px;
+}
+
+.profile-page__title {
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--color-text);
+  margin-bottom: 20px;
+}
+
+.profile-page__card {
+  background-color: var(--color-surface);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-md);
+  padding: 20px;
+  margin-bottom: 16px;
+  transition: all var(--transition-normal);
+}
+
+.profile-page__card:hover {
+  box-shadow: var(--shadow-lg);
+  transform: translateY(-2px);
+}
+
+.profile-page__section-title {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--color-text);
+  margin-bottom: 16px;
+  padding-bottom: 8px;
+  border-bottom: 2px solid var(--color-primary);
+}
+
+.profile-page__info {
+  font-size: 14px;
+  color: var(--color-text);
+  margin-bottom: 8px;
+}
+
+.profile-page__bonus-balance {
+  font-size: 18px;
+  color: var(--color-primary);
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.profile-page__bonus-info {
+  font-size: 13px;
+  color: var(--color-text-secondary);
+  margin: 0;
+}
+
+.profile-page__empty {
+  font-size: 14px;
+  color: var(--color-text-secondary);
+  text-align: center;
+  padding: 20px;
+}
+
+.profile-page__orders {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.profile-page__order {
+  background-color: var(--color-background);
+  border-left: 4px solid var(--color-secondary);
+  border-radius: var(--radius-sm);
+  padding: 12px;
+  font-size: 13px;
+}
+
+.profile-page__order-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.profile-page__order-header p {
+  margin: 0;
+}
+
+.profile-page__order-status {
+  background-color: var(--color-primary);
+  color: white;
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.profile-page__order-total {
+  color: var(--color-primary);
+  font-weight: 600;
+  margin: 4px 0;
+}
+
+.profile-page__order-bonus {
+  color: var(--color-secondary);
+  font-weight: 600;
+  margin: 4px 0;
+}
